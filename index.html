@@ -9,28 +9,25 @@
 <body>
     <h1>Calculator</h1>
     <div class="display">
-    <input type="number" placeholder="Enter Number" class="input-screen">
-    <input placeholder="Enter operator" class="operator-screen">
-    <input type="number" class="input-screen2" placeholder="Enter Number">
-    <p>=</p>
-    <p class="results"></p>
+    <input type="text" placeholder="Enter Number" class="input-screen">
     </div>
     <div class="calculator">
-    <button class="zero-button">0</button>
-    <button class="one-button">1</button>
-    <button class="two-button">2</button>
-    <button class="three-button">3</button>
-    <button class="four-button">4</button>
-    <button class="five-button">5</button>
-    <button class="six-button">6</button>
-    <button class="seven-button">7</button>
-    <button class="eight-button">8</button>
-    <button class="nine-button">9</button>
-    <button class="plus-button">+</button>
-    <button class="substract-button">-</button>
-    <button class="multiplication-button">*</button>
-    <button class="division-button">/</button>
+    <button class="zero-button" onclick="appendNumber('0')">0</button>
+    <button class="one-button" onclick="appendNumber('1')">1</button>
+    <button class="two-button" onclick="appendNumber('2')">2</button>
+    <button class="three-button" onclick="appendNumber('3')">3</button>
+    <button class="four-button" onclick="appendNumber('4')">4</button>
+    <button class="five-button" onclick="appendNumber('5')">5</button>
+    <button class="six-button" onclick="appendNumber('6')">6</button>
+    <button class="seven-button" onclick="appendNumber('7')">7</button>
+    <button class="eight-button" onclick="appendNumber('8')">8</button>
+    <button class="nine-button" onclick="appendNumber('9')">9</button>
+    <button class="plus-button" onclick="appendOperations('+')">+</button>
+    <button class="substract-button" onclick="appendOperations('-')">-</button>
+    <button class="multiplication-button" onclick="appendOperations('*')">*</button>
+    <button class="division-button" onclick="appendOperations('/')">/</button>
     <button class="equal-button" onclick="calculate()">=</button>
+    <button class="clear" onclick="clear()">C</button>
     </div>
     <script src="index.js"></script>
 </body>
